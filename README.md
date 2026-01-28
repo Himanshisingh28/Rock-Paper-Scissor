@@ -19,7 +19,12 @@
   •Paper covers Rock 📄🪨
 
 ## Feature 
---python3
+• Built using Python 3
+• Simple and interactive gameplay
+• Beginner-friendly project
+
+## Technology used
+• python
 
 ## Author
 -Himanshee
